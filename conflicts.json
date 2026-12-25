@@ -1,0 +1,632 @@
+[
+  {
+    "visited": "キューバ",
+    "visited_iso2": "CU",
+    "affected_destination": "アメリカ合衆国",
+    "affected_iso2": "US",
+    "effect": "ESTA不可でBビザ（等の非移民ビザ）必須",
+    "condition": "2021年1月12日以降にキューバに渡航・滞在したことがある場合。キューバ国籍との二重国籍保持者も対象（渡航歴がなくても不可）。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.cbp.gov/travel/international-visitors/visa-waiver-program/visa-waiver-program-improvement-and-terrorist-travel-prevention-act-faq",
+      "https://www.gov.uk/foreign-travel-advice/usa/print"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "日本はVisa Waiver Program参加国。入国自体が禁止されるのではなく、ESTA（VWP）が使えず事前に米国大使館・領事館でビザ取得が必要。既存ESTAも取消対象となり得る。VWP参加国の軍務・政府常勤職員の公務による滞在の例外はキューバには適用されないとされる。DHSによる個別waiverの可能性はあるが自動ではない。"
+  },
+  {
+    "visited": "イラン",
+    "visited_iso2": "IR",
+    "affected_destination": "アメリカ合衆国",
+    "affected_iso2": "US",
+    "effect": "ESTA不可でBビザ（等の非移民ビザ）必須",
+    "condition": "2011年3月1日以降にイランに渡航・滞在したことがある場合。イラン国籍との二重国籍保持者も対象。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.cbp.gov/travel/international-visitors/visa-waiver-program/visa-waiver-program-improvement-and-terrorist-travel-prevention-act-faq",
+      "https://www.gov.uk/foreign-travel-advice/usa/print"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "日本はVisa Waiver Program参加国。入国自体が禁止されるのではなく、ESTA（VWP）が使えず事前に米国大使館・領事館でビザ取得が必要。既存ESTAも取消対象となり得る。VWP参加国の軍務・政府常勤職員の公務による滞在には限定的例外あり。二重国籍には例外は適用されない。"
+  },
+  {
+    "visited": "イラク",
+    "visited_iso2": "IQ",
+    "affected_destination": "アメリカ合衆国",
+    "affected_iso2": "US",
+    "effect": "ESTA不可でBビザ（等の非移民ビザ）必須",
+    "condition": "2011年3月1日以降にイラクに渡航・滞在したことがある場合。イラク国籍との二重国籍保持者も対象。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.cbp.gov/travel/international-visitors/visa-waiver-program/visa-waiver-program-improvement-and-terrorist-travel-prevention-act-faq",
+      "https://www.gov.uk/foreign-travel-advice/usa/print"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "日本はVisa Waiver Program参加国。入国自体が禁止されるのではなく、ESTA（VWP）が使えず事前に米国大使館・領事館でビザ取得が必要。既存ESTAも取消対象となり得る。VWP参加国の軍務・政府常勤職員の公務による滞在には限定的例外あり。二重国籍には例外は適用されない。"
+  },
+  {
+    "visited": "シリア",
+    "visited_iso2": "SY",
+    "affected_destination": "アメリカ合衆国",
+    "affected_iso2": "US",
+    "effect": "ESTA不可でBビザ（等の非移民ビザ）必須",
+    "condition": "2011年3月1日以降にシリアに渡航・滞在したことがある場合。シリア国籍との二重国籍保持者も対象。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.cbp.gov/travel/international-visitors/visa-waiver-program/visa-waiver-program-improvement-and-terrorist-travel-prevention-act-faq",
+      "https://www.gov.uk/foreign-travel-advice/usa/print"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "日本はVisa Waiver Program参加国。入国自体が禁止されるのではなく、ESTA（VWP）が使えず事前に米国大使館・領事館でビザ取得が必要。既存ESTAも取消対象となり得る。VWP参加国の軍務・政府常勤職員の公務による滞在には限定的例外あり。二重国籍には例外は適用されない。"
+  },
+  {
+    "visited": "スーダン",
+    "visited_iso2": "SD",
+    "affected_destination": "アメリカ合衆国",
+    "affected_iso2": "US",
+    "effect": "ESTA不可でBビザ（等の非移民ビザ）必須",
+    "condition": "2011年3月1日以降にスーダンに渡航・滞在したことがある場合。スーダン国籍との二重国籍保持者も対象。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.cbp.gov/travel/international-visitors/visa-waiver-program/visa-waiver-program-improvement-and-terrorist-travel-prevention-act-faq",
+      "https://www.gov.uk/foreign-travel-advice/usa/print"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "日本はVisa Waiver Program参加国。入国自体が禁止されるのではなく、ESTA（VWP）が使えず事前に米国大使館・領事館でビザ取得が必要。既存ESTAも取消対象となり得る。VWP参加国の軍務・政府常勤職員の公務による滞在には限定的例外あり。二重国籍には例外は適用されない。"
+  },
+  {
+    "visited": "北朝鮮",
+    "visited_iso2": "KP",
+    "affected_destination": "アメリカ合衆国",
+    "affected_iso2": "US",
+    "effect": "ESTA不可でBビザ（等の非移民ビザ）必須",
+    "condition": "2011年3月1日以降に北朝鮮に渡航・滞在したことがある場合。北朝鮮国籍との二重国籍保持者も対象。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.cbp.gov/travel/international-visitors/visa-waiver-program/visa-waiver-program-improvement-and-terrorist-travel-prevention-act-faq",
+      "https://www.gov.uk/foreign-travel-advice/usa/print"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "日本はVisa Waiver Program参加国。入国自体が禁止されるのではなく、ESTA（VWP）が使えず事前に米国大使館・領事館でビザ取得が必要。既存ESTAも取消対象となり得る。軍務・政府公務の例外は北朝鮮には適用されないとされる。二重国籍にも例外なし。"
+  },
+  {
+    "visited": "リビア",
+    "visited_iso2": "LY",
+    "affected_destination": "アメリカ合衆国",
+    "affected_iso2": "US",
+    "effect": "ESTA不可でBビザ（等の非移民ビザ）必須",
+    "condition": "2011年3月1日以降にリビアに渡航・滞在したことがある場合。リビア国籍との二重国籍だけでは対象にならない。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.cbp.gov/travel/international-visitors/visa-waiver-program/visa-waiver-program-improvement-and-terrorist-travel-prevention-act-faq",
+      "https://www.gov.uk/foreign-travel-advice/usa/print"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "日本はVisa Waiver Program参加国。入国自体が禁止されるのではなく、ESTA（VWP）が使えず事前に米国大使館・領事館でビザ取得が必要。既存ESTAも取消対象となり得る。VWP参加国の軍務・政府常勤職員の公務による滞在には限定的例外あり。"
+  },
+  {
+    "visited": "ソマリア",
+    "visited_iso2": "SO",
+    "affected_destination": "アメリカ合衆国",
+    "affected_iso2": "US",
+    "effect": "ESTA不可でBビザ（等の非移民ビザ）必須",
+    "condition": "2011年3月1日以降にソマリアに渡航・滞在したことがある場合。ソマリア国籍との二重国籍だけでは対象にならない。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.cbp.gov/travel/international-visitors/visa-waiver-program/visa-waiver-program-improvement-and-terrorist-travel-prevention-act-faq",
+      "https://www.gov.uk/foreign-travel-advice/usa/print"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "日本はVisa Waiver Program参加国。入国自体が禁止されるのではなく、ESTA（VWP）が使えず事前に米国大使館・領事館でビザ取得が必要。既存ESTAも取消対象となり得る。VWP参加国の軍務・政府常勤職員の公務による滞在には限定的例外あり。"
+  },
+  {
+    "visited": "イエメン",
+    "visited_iso2": "YE",
+    "affected_destination": "アメリカ合衆国",
+    "affected_iso2": "US",
+    "effect": "ESTA不可でBビザ（等の非移民ビザ）必須",
+    "condition": "2011年3月1日以降にイエメンに渡航・滞在したことがある場合。イエメン国籍との二重国籍だけでは対象にならない。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.cbp.gov/travel/international-visitors/visa-waiver-program/visa-waiver-program-improvement-and-terrorist-travel-prevention-act-faq",
+      "https://www.gov.uk/foreign-travel-advice/usa/print"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "日本はVisa Waiver Program参加国。入国自体が禁止されるのではなく、ESTA（VWP）が使えず事前に米国大使館・領事館でビザ取得が必要。既存ESTAも取消対象となり得る。VWP参加国の軍務・政府常勤職員の公務による滞在には限定的例外あり。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "レバノン",
+    "affected_iso2": "LB",
+    "effect": "入国拒否の可能性（有効なレバノンビザがあっても拒否され得る）",
+    "condition": "パスポートにイスラエルのスタンプ／査証／国境スタンプがある場合。エジプト・ヨルダンのイスラエル国境付近の事務所発行スタンプでも、イスラエル訪問を示すとして拒否され得る。レバノン法上イスラエルへの／からの渡航は違法とされる。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/lebanon/entry-requirements",
+      "https://travel.gc.ca/destinations/lebanon",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "シリア",
+    "affected_iso2": "SY",
+    "effect": "入国拒否の可能性",
+    "condition": "パスポートがイスラエルへの過去の渡航を示す場合。イスラエル国籍保持者は入国不可と英国FCDOが明記。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/syria/entry-requirements",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "イラン",
+    "affected_iso2": "IR",
+    "effect": "入国拒否の可能性",
+    "condition": "パスポートにイスラエルのスタンプ、またはイスラエルとの国境通過地点の他国スタンプがある場合。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/iran/entry-requirements",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "クウェート",
+    "affected_iso2": "KW",
+    "effect": "ビザ発給拒否／入国拒否の可能性",
+    "condition": "パスポートにイスラエルのスタンプがある場合。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/kuwait/entry-requirements",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "リビア",
+    "affected_iso2": "LY",
+    "effect": "入国不可（パスポートが受け付けられない）",
+    "condition": "パスポートがイスラエルへの過去の渡航を示す場合、リビア渡航用として受け付けられないと英国FCDOが明記。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/libya/entry-requirements",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "サウジアラビア",
+    "affected_iso2": "SA",
+    "effect": "入国拒否の可能性",
+    "condition": "パスポートがイスラエルへの渡航、またはイスラエル出生を示す場合、入国を認められない可能性があると英国FCDOが明記。運用は時期・審査により変わり得るため事前確認が必要。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/saudi-arabia/entry-requirements",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "スーダン",
+    "affected_iso2": "SD",
+    "effect": "入国不可",
+    "condition": "パスポートにイスラエルの査証、入国・出国スタンプがある場合、スーダン入国は認められないと英国FCDOが明記。",
+    "status": "confirmed",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/sudan/entry-requirements",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "イエメン",
+    "affected_iso2": "YE",
+    "effect": "入国拒否の可能性",
+    "condition": "イスラエルへの渡航証拠（スタンプ／査証）がある場合。英国パスポート当局の追加パスポート発行ガイダンスで、イスラエルから渡航すると入国拒否され得る国として明記。",
+    "status": "confirmed",
+    "sources": [
+      "https://Www.Gov.Uk/government/publications/additional-passports/additional-passports-accessible",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "イラク",
+    "affected_iso2": "IQ",
+    "effect": "入国拒否／追加審査の可能性",
+    "condition": "イスラエルの査証・国境スタンプがある場合、イラクビザ発給前に追加審査の対象となる（クルディスタン地域への渡航は除くとカナダ政府）。英国ガイダンスでも入国拒否され得る国として明記。",
+    "status": "confirmed",
+    "sources": [
+      "https://travel.gc.ca/destinations/iraq",
+      "https://Www.Gov.Uk/government/publications/additional-passports/additional-passports-accessible",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "パキスタン",
+    "affected_iso2": "PK",
+    "effect": "入国拒否の可能性",
+    "condition": "イスラエルの入国スタンプ／査証がある場合。英国パスポート当局の追加パスポート発行ガイダンスで明記。ただし個別運用の公式な現行明記は確認できていないため、渡航前に大使館確認が必要。",
+    "status": "confirmed",
+    "sources": [
+      "https://Www.Gov.Uk/government/publications/additional-passports/additional-passports-accessible",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "カタール",
+    "affected_iso2": "QA",
+    "effect": "入国拒否の可能性",
+    "condition": "パスポートにイスラエルの査証、国境スタンプ、またはイスラエルとの国境通過で発行されたエジプト／ヨルダンの国境スタンプがある場合、カナダ政府が入国拒否され得ると警告。",
+    "status": "confirmed",
+    "sources": [
+      "https://travel.gc.ca/destinations/qatar",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "アフガニスタン",
+    "affected_iso2": "AF",
+    "effect": "入国拒否の可能性",
+    "condition": "パスポートにイスラエルの査証・国境スタンプ、またはイスラエル国境付近のエジプト／ヨルダン国境スタンプがある場合、カナダ政府が入国拒否され得ると警告。",
+    "status": "confirmed",
+    "sources": [
+      "https://travel.gc.ca/destinations/afghanistan",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "アルジェリア",
+    "affected_iso2": "DZ",
+    "effect": "入国拒否の可能性（未確認）",
+    "condition": "イスラエル渡航証拠がある場合に拒否されるとする非公式一覧があるが、政府公式情報で日本パスポート保持者への適用を直接確認できなかった。",
+    "status": "unconfirmed",
+    "sources": [
+      "https://en.wikivoyage.org/w/index.php?title=Visa_trouble&action=edit&oldid=3467920",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "バングラデシュ",
+    "affected_iso2": "BD",
+    "effect": "入国困難の可能性（未確認）",
+    "condition": "イスラエルパスポートへの制限とは別に、日本パスポートにイスラエルスタンプがある場合の拒否を政府公式情報で確認できなかった。非公式情報では程度の軽い困難の可能性が挙げられる一方、スタンプがあっても入国可能とする情報もある。",
+    "status": "unconfirmed",
+    "sources": [
+      "https://en.wikivoyage.org/w/index.php?title=Visa_trouble&action=edit&oldid=3467920",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "マレーシア",
+    "affected_iso2": "MY",
+    "effect": "入国困難の可能性（未確認）",
+    "condition": "イスラエル国籍者は内務省の許可等が必要とされるが、日本パスポートにイスラエルスタンプがあるだけでの拒否を政府公式情報で確認できなかった。",
+    "status": "unconfirmed",
+    "sources": [
+      "https://en.wikivoyage.org/w/index.php?title=Visa_trouble&action=edit&oldid=3467920",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "インドネシア",
+    "affected_iso2": "ID",
+    "effect": "入国困難の可能性（未確認）",
+    "condition": "イスラエルとの国交がないが、日本パスポートにイスラエルスタンプがある場合の拒否を政府公式情報で確認できなかった。スタンプがあっても入国可能とする非公式情報もある。",
+    "status": "unconfirmed",
+    "sources": [
+      "https://againstthecompass.com/en/avoid-israeli-passport-stamp/",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "visited": "イスラエル",
+    "visited_iso2": "IL",
+    "affected_destination": "モルディブ",
+    "affected_iso2": "MV",
+    "effect": "イスラエルパスポートでの入国不可（日本パスポートのイスラエルスタンプについては未確認）",
+    "condition": "2025年4月15日以降、イスラエルパスポートでの入国は認められないとモルディブ政府系FAQが明記。ただしこれはイスラエルパスポート自体への措置であり、イスラエル渡航歴・スタンプのある日本パスポートへの適用は確認できなかった。",
+    "status": "unconfirmed",
+    "sources": [
+      "https://mdvmission.gov.mv/de/articles/frequently-asked-questions-4",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_044.html",
+      "https://www.gov.uk/foreign-travel-advice/israel/entry-requirements"
+    ],
+    "checked_date": "2026-12-25",
+    "notes": "イスラエルはベン・グリオン空港入国時、原則パスポートにスタンプを押さず入国カードを発行する（他の入国地点ではカードまたはスタンプの場合あり）。ただし陸路でヨルダン／エジプトと出入国した際の両国の国境スタンプからイスラエル渡航が推測され、拒否理由となり得る。外務省も、イスラエル査証・出入国スタンプがある場合にイスラエルと国交がないアラブ・イスラム諸国で入国拒否され、イスラエル-エジプト／イスラエル-ヨルダンのスタンプでも拒否され得ると警告している。"
+  },
+  {
+    "affected_destination": "アゼルバイジャン",
+    "affected_iso2": "AZ",
+    "checked_date": "2026-12-25",
+    "condition": "アゼルバイジャン当局の許可なく同地域を訪問し、旅券に「アルツァフ共和国」のビザ／入国スタンプがある場合、または当局が他の経路で訪問を知った場合",
+    "effect": "ビザ発給不可・入国拒否の可能性",
+    "notes": "ドイツ外務省は、旅券に同地域のビザ／スタンプがあればアゼルバイジャンのビザは発給されず、周辺の旧占領地域への旅行を当局が別途知った場合も原則同様と明記。英国FCDOも、ハンケンディ等アゼルバイジャン南西部を許可なく訪れた者は入国を拒否され得るとし、事前にアゼルバイジャン大使館への連絡を勧めている。アゼルバイジャン側の許可を得た訪問は対象外。",
+    "sources": [
+      "https://baku.diplo.de/az-de/willkommen-in-aserbaidschan/reise-sicherheit",
+      "https://www.gov.uk/foreign-travel-advice/azerbaijan/regional-risks"
+    ],
+    "status": "confirmed",
+    "visited": "ナゴルノ・カラバフ（旧「アルツァフ共和国」）および周辺の旧占領地域",
+    "visited_iso2": null
+  },
+  {
+    "affected_destination": "アゼルバイジャン",
+    "affected_iso2": "AZ",
+    "checked_date": "2026-12-25",
+    "condition": "旅券にアルメニアのビザがある場合",
+    "effect": "入国審査の長期化・質問、場合により入国拒否",
+    "notes": "アルメニア訪問自体が自動的な入国禁止になる公式規定は確認できていない。ドイツ外務省は、アルメニアのビザがある旅行者はアゼルバイジャン入国時に長い待ち時間と質問を覚悟すべきで、入国拒否もあり得ると警告している。ナゴルノ・カラバフ訪問歴がある場合は別途、上記のビザ発給不可・入国拒否の対象になる。",
+    "sources": [
+      "https://baku.diplo.de/az-de/willkommen-in-aserbaidschan/reise-sicherheit"
+    ],
+    "status": "confirmed",
+    "visited": "アルメニア",
+    "visited_iso2": "AM"
+  },
+  {
+    "affected_destination": "アルメニア",
+    "affected_iso2": "AM",
+    "checked_date": "2026-12-25",
+    "condition": "旅券にアゼルバイジャンの入国・出国スタンプがある場合",
+    "effect": "入国時に短い質問を受ける可能性",
+    "notes": "出典はドイツ外務省の旅行・安全情報を転載したページ。アゼルバイジャンのスタンプだけでアルメニア入国が不可になる旨の記載はなく、短い質問への備えが示されているにとどまる。",
+    "sources": [
+      "https://www.reisebank.de/laenderinfos/armenien"
+    ],
+    "status": "confirmed",
+    "visited": "アゼルバイジャン",
+    "visited_iso2": "AZ"
+  },
+  {
+    "affected_destination": "セルビア",
+    "affected_iso2": "RS",
+    "checked_date": "2026-12-25",
+    "condition": "セルビアの入国スタンプ（ベオグラード／ニシュ／クラリェヴォ各空港、またはボスニア・ヘルツェゴビナ、ブルガリア、クロアチア、ハンガリー、モンテネグロ、北マケドニア、ルーマニアとの陸路国境で受けたもの）がないまま、第三国・空路等からコソボに入り、そこから陸路でセルビアへ向かう場合",
+    "effect": "コソボから直接セルビアへ入国しようとすると入国拒否の可能性が高い",
+    "notes": "セルビアはコソボとの通過点を公式の国際国境検問所と認めていない。日本外務省も、第三国からコソボに入国して陸路セルビアへ入ろうとすると不法入国とみなされ入国を拒否されると警告。セルビア→コソボ→セルビアの往復は可能とされ、有効なセルビア入国スタンプがない場合は第三国経由が勧められている。",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/serbia/entry-requirements",
+      "https://www.gov.uk/foreign-travel-advice/kosovo/entry-requirements",
+      "http://www.anzen.mofa.go.jp/m/mbimmigration_175.html"
+    ],
+    "status": "confirmed",
+    "visited": "コソボ",
+    "visited_iso2": null
+  },
+  {
+    "affected_destination": "セルビア",
+    "affected_iso2": "RS",
+    "checked_date": "2026-12-25",
+    "condition": "旅券に「コソボ共和国」の入国スタンプがある場合",
+    "effect": "入国拒否、またはコソボのスタンプ取消しの事例",
+    "notes": "英国FCDOは、コソボのスタンプがある外国人がセルビア入国を拒否された事例や、スタンプを取り消された孤立した事例を把握していると明記。常に拒否されるという規定ではなく、経路条件（前レコード）と併せて注意が必要。",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/serbia/entry-requirements",
+      "https://www.gov.uk/foreign-travel-advice/kosovo/entry-requirements"
+    ],
+    "status": "confirmed",
+    "visited": "コソボ",
+    "visited_iso2": null
+  },
+  {
+    "affected_destination": "ジョージア",
+    "affected_iso2": "GE",
+    "checked_date": "2026-12-25",
+    "condition": "ロシア側からアブハジアを経由してジョージアへ入る場合。旅券に自称当局の入出国スタンプがあると、未承認の国境通過による不法入国とみなされ得る",
+    "effect": "不法入国として高額罰金または最長4年の禁錮の可能性",
+    "notes": "ジョージア法上、ロシアから南オセチア／アブハジア経由でジョージアへ入ることは違法。ジョージア政府管理地域側から入る場合とは扱いが異なる。",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks",
+      "https://travel.gc.ca/destinations/georgia"
+    ],
+    "status": "confirmed",
+    "visited": "アブハジア",
+    "visited_iso2": null
+  },
+  {
+    "affected_destination": "ジョージア",
+    "affected_iso2": "GE",
+    "checked_date": "2026-12-25",
+    "condition": "ロシア側から南オセチアを経由してジョージアへ入る場合。旅券に自称当局の入出国スタンプがあると、未承認の国境通過による不法入国とみなされ得る",
+    "effect": "不法入国として高額罰金または最長4年の禁錮の可能性",
+    "notes": "ジョージア法上、ロシアから南オセチア／アブハジア経由でジョージアへ入ることは違法。カナダ政府も、両地域の自称当局が旅券にスタンプを押すとジョージア当局に不法入国とみなされ得ると警告している。",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/georgia/regional-risks",
+      "https://travel.gc.ca/destinations/georgia"
+    ],
+    "status": "confirmed",
+    "visited": "南オセチア",
+    "visited_iso2": null
+  },
+  {
+    "affected_destination": "キプロス共和国（南側）",
+    "affected_iso2": "CY",
+    "checked_date": "2026-12-25",
+    "condition": "エルジャン空港など北側からキプロス島に入り、その後グリーンラインを越えて南側へ移動しようとする場合",
+    "effect": "不法入国とみなされ、罰金、南側への入国・南側からの出国の拒否、北側へ戻ることの阻止の可能性",
+    "notes": "英国FCDOによれば、キプロス共和国当局は北側（エルジャン空港等）経由の入国を不法入国とみなす。南側（ラルナカ／パフォス等）から正規に入国して北側を訪問すること自体とは区別される。北側滞在期間は南側の90日ビザなし滞在枠に算入される。",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/cyprus/entry-requirements"
+    ],
+    "status": "confirmed",
+    "visited": "北キプロス",
+    "visited_iso2": null
+  },
+  {
+    "affected_destination": "モルドバ",
+    "affected_iso2": "MD",
+    "checked_date": "2026-12-25",
+    "condition": "ウクライナ側など、モルドバ当局が管理しない沿ドニエストル区間を通ってモルドバへ入国した場合",
+    "effect": "72時間以内の到着登録が必要。登録しないとモルドバ出国時に重大な問題が生じる可能性",
+    "notes": "登録先は国境検問所、移民・庇護局支部、公共サービス庁事務所等で、登録証が出国時に必要。沿ドニエストルのチェックポイントでは旅券は確認されるがスタンプは押されず、移住カードが発行される。なお確認時点ではウクライナと沿ドニエストル間の国境通過点は閉鎖中と案内されている。キシナウ側から日帰りで沿ドニエストルを訪れる場合とは条件が異なる。",
+    "sources": [
+      "https://travel.gc.ca/destinations/moldova",
+      "https://travel.state.gov/en/international-travel/travel-advisories/moldova.html",
+      "https://www.gov.uk/foreign-travel-advice/moldova/print"
+    ],
+    "status": "confirmed",
+    "visited": "沿ドニエストル（トランスニストリア）",
+    "visited_iso2": null
+  },
+  {
+    "affected_destination": "ウクライナ",
+    "affected_iso2": "UA",
+    "checked_date": "2026-12-25",
+    "condition": "ケルチ橋の道路・鉄道、クリミアの空港・港など、ウクライナ当局が管理していない国境通過点を通ってロシア側からクリミアへ入域した場合",
+    "effect": "不法入国として逮捕・罰金・ウクライナへの渡航禁止（入国禁止）の可能性",
+    "notes": "国際的に認められたウクライナ領へ、ウクライナ当局が管理していない通過点から入ることは違法。理論上はウクライナ国家移民庁の特別許可が必要だが、戦争のため現在外国人はクリミアへ出入りできないと案内されている。クリミアの港（ケルチ、セヴァストポリ、フェオドシヤ、ヤルタ、エフパトリヤ）は国際航行に閉鎖指定。",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/ukraine/entry-requirements",
+      "https://www.gov.uk/foreign-travel-advice/ukraine/regional-risks"
+    ],
+    "status": "confirmed",
+    "visited": "クリミア",
+    "visited_iso2": null
+  },
+  {
+    "affected_destination": "ウクライナ",
+    "affected_iso2": "UA",
+    "checked_date": "2026-12-25",
+    "condition": "ロシア側から、ドネツク州の全陸路国境、ルハンスク州の全陸路国境・港、ドニプロ川以東のヘルソン州の港など、ウクライナ当局が管理していない通過点を通って入域した場合",
+    "effect": "不法入国として逮捕・罰金・ウクライナへの渡航禁止（入国禁止）の可能性",
+    "notes": "ウクライナ当局が管理していない地域へ行く場合は国家移民庁への申請が必要と案内されている。ロシア本土を訪問しただけの場合にウクライナ入国が自動的に不可になる公式規定は、今回の確認範囲では見つからなかった。",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/ukraine/entry-requirements"
+    ],
+    "status": "confirmed",
+    "visited": "ドネツク州・ルハンスク州・ヘルソン州等、ウクライナ当局が管理していない地域",
+    "visited_iso2": null
+  },
+  {
+    "affected_destination": "モロッコ",
+    "affected_iso2": "MA",
+    "checked_date": "2026-12-25",
+    "condition": "モロッコ／西サハラへ最初に入る際にモロッコ国境当局の旅券スタンプを受けていない場合",
+    "effect": "モロッコ国境当局の入国スタンプがないと出国時に困難が生じる可能性",
+    "notes": "モロッコ実効支配地域はモロッコの入国管理下にあり、旅行は制限され、個人旅行者は国境で引き返され得る。ポリサリオ戦線側地域への訪問歴やそのスタンプによりモロッコ入国が不可になる公式規定は、今回の確認範囲では見つからなかった。",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/western-sahara/print"
+    ],
+    "status": "confirmed",
+    "visited": "西サハラ（モロッコ実効支配地域）",
+    "visited_iso2": "EH"
+  },
+  {
+    "affected_destination": "中国",
+    "affected_iso2": "CN",
+    "checked_date": "2026-12-25",
+    "condition": "日本のパスポートに台湾の入国スタンプ／渡航歴がある場合",
+    "effect": "入国不可・ビザ必須化は公式情報では確認できない",
+    "notes": "非公式情報では、日本を含む多くの国のパスポート所持者については台湾訪問が中国入国に影響することはほとんどないとされるが、中国政府・大使館等の公式情報で台湾渡航歴の扱いを明示したものは確認できなかった。台湾のパスポート所持者自身に対する中国の扱い（台胞証等）とは別問題であり、本レコードは日本パスポート保持者を対象とする。",
+    "sources": [
+      "https://www.kosupatravel.com/entry/2025/03/04/100000"
+    ],
+    "status": "unconfirmed",
+    "visited": "台湾",
+    "visited_iso2": "TW"
+  },
+  {
+    "affected_destination": "韓国",
+    "affected_iso2": "KR",
+    "checked_date": "2026-12-25",
+    "condition": "旅券等に北朝鮮渡航の証拠がある外国人が韓国へ入国する場合",
+    "effect": "自動的な入国不可は公式情報では確認できない。徹底した審査を受ける可能性が指摘されている",
+    "notes": "出典はいずれも政府公式情報ではない。北朝鮮のビザは通常別紙で発給され旅券にスタンプが押されないとされる。韓国政府公式情報で、北朝鮮を訪問した外国人（日本人含む）を一律に入国不可とする規定は確認できなかった。米国ESTAへの影響は担当外のため除外。",
+    "sources": [
+      "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Chazen/Visa%20and%20Security%20report%20PDF/Study%20Tours/ISOS%20South%20Korea%20DestinationGuide.pdf",
+      "https://www.youngpioneertours.com/10-myths-about-tourism-in-north-korea/"
+    ],
+    "status": "unconfirmed",
+    "visited": "北朝鮮",
+    "visited_iso2": "KP"
+  },
+  {
+    "affected_destination": "インド",
+    "affected_iso2": "IN",
+    "checked_date": "2026-12-25",
+    "condition": "日本のパスポート保持者がパキスタンを訪問した後にインドのビザ／eビザを申請する場合",
+    "effect": "単なる訪問歴による入国不可・eビザ不可は公式情報では確認できない。インドのビザ申請で過去3年間のSAARC諸国訪問歴の申告が求められる場合がある",
+    "notes": "インドeビザが使えないのはパキスタンのパスポート所持者や、本人・父母・祖父母がパキスタンで出生／永住していた者等であり、日本人がパキスタンを旅行しただけの場合はその除外に当たらないとされる。出典は非公式のためunconfirmedとした。インド・パキスタン間の陸路国境（ワガ／アタリ）の閉鎖は経路の問題であり、訪問歴による入国制限とは区別される。",
+    "sources": [
+      "https://india.exnovisa.com/visa/form-guide/",
+      "https://myvisaassistance.com/blog/india-e-visa-application-process/"
+    ],
+    "status": "unconfirmed",
+    "visited": "パキスタン",
+    "visited_iso2": "PK"
+  }
+]
